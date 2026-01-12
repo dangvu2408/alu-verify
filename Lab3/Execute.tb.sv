@@ -1,4 +1,15 @@
 `include "data_defs.v"
+// `include "Packet.sv"
+// `include "Generator.sv"
+// `include "Scoreboard.sv"
+// `include "Driver.sv"
+// `include "Receiver.sv"
+
+import Packet_sv_unit::Packet;
+import Generator_sv_unit::Generator;
+import Driver_sv_unit::Driver;
+import Receiver_sv_unit::Receiver;
+import Scoreboard_sv_unit::Scoreboard;
 
 program Execute_test(Execute_io.TB Execute, DUT_probe_if Prober);
 	parameter   reg_wd    	=   `REGISTER_WIDTH;
@@ -12,10 +23,10 @@ program Execute_test(Execute_io.TB Execute, DUT_probe_if Prober);
 	int 	number_packets;
 	
 	initial begin
-		pkt_sent = new();
 		number_packets = 100;
-        	generator = new("Generator", number_packets);
-		sb = new(); // NOTE THAT THERE ARE DEFAULT VALUES FOR THE NEW FUNCTION 
+		pkt_sent = new;
+        generator = new("Generator", number_packets);
+		sb = new; // NOTE THAT THERE ARE DEFAULT VALUES FOR THE NEW FUNCTION 
 					// FOR THE SCOREBOARD 
 		drvr = new("drvr[0]", generator.in_box, sb.driver_mbox, Execute);
 		rcvr = new("rcvr[0]", sb.receiver_mbox, Execute, Prober);  

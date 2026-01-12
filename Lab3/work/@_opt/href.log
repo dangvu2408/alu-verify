@@ -1,0 +1,32 @@
+BEGIN 3:DUT_probe_if:fast__1:work
+    enable_arith :  1:Receiver_sv_unit:fast:work
+    enable_shift :  1:Receiver_sv_unit:fast:work
+    shift_number :  1:Receiver_sv_unit:fast:work
+    operation :  1:Receiver_sv_unit:fast:work
+    opselect :  1:Receiver_sv_unit:fast:work
+    aluin2 :  1:Receiver_sv_unit:fast:work
+    aluin1 :  1:Receiver_sv_unit:fast:work
+END 
+BEGIN 1:Top:fast:work
+    operation :  1:Execute_test_top:fast:work
+    aluin1 :  1:Execute_test_top:fast:work
+    enable_arith :  1:Execute_test_top:fast:work
+    enable_shift :  1:Execute_test_top:fast:work
+    opselect :  1:Execute_test_top:fast:work
+    shift_number :  1:Execute_test_top:fast:work
+    aluin2 :  1:Execute_test_top:fast:work
+END 
+BEGIN 3:Execute_io:fast__2:work
+    mem_data_write_out :  1:Execute_test_top:fast:work
+    clock :  1:Execute_test_top:fast:work
+    aluout :  1:Execute_test_top:fast:work
+    src1 :  1:Execute_test_top:fast:work
+    imm :  1:Execute_test_top:fast:work
+    mem_data_read_in :  1:Execute_test_top:fast:work
+    src2 :  1:Execute_test_top:fast:work
+    mem_write_en :  1:Execute_test_top:fast:work
+    enable_ex :  1:Execute_test_top:fast:work
+    carry :  1:Execute_test_top:fast:work
+    reset :  1:Execute_test:fast:work 1:Execute_test_top:fast:work
+    control_in :  1:Execute_test_top:fast:work
+END 

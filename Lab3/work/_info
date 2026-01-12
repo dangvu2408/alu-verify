@@ -1,6 +1,8 @@
 m255
 K4
 z2
+!s12c _opt
+Z0 !s99 nomlopt
 !s11f vlog 2024.1 2024.02, Feb  1 2024
 13
 !s112 1.1
@@ -9,61 +11,76 @@ z2
 !i10f 100
 cModel Technology
 dD:/backup_later/ET4356/QuestaSim/lab_main/lab_1/uart
+T_opt
+!s11d Receiver_sv_unit D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/work 2 DUT_probe_if 1 D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/work Execute_io 1 D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/work 
+!s11d Driver_sv_unit D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/work 1 Execute_io 1 D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/work 
+!s110 1768228967
+V[aakg9TFNK]nNaGz]DbZe1
+04 16 4 work Execute_test_top fast 0
+=1-b48c9d17587f-69650866-30-3e2c
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2024.1;79
 vALU
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp
-Z0 !s110 1768220609
+Z2 !s110 1768222864
 !i10b 1
 !s100 oCBh[H@8B1;?[>dzZgW]41
 I2k^Sc35XbH2NIMD9c8SSc1
 !i119 1
-Z1 dD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3
-Z2 w1257046020
+Z3 dD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3
+Z4 w1257046020
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp
-!i122 230
+!i122 338
 L0 2 42
-Z3 VDg1SIo80bB@j0V0VzS_@n1
-Z4 OL;L;2024.1;79
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2024.1;79
 r1
 !s85 0
 31
-Z5 !s108 1768220609.000000
+Z7 !s108 1768222864.000000
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp|
 !i113 0
-Z6 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
-Z7 tCvgOpt 0
+Z8 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
 n@a@l@u
 vArith_ALU
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
-R0
+R2
 !i10b 1
 !s100 MAd68[N5`X`g?^^z`P:G93
 I<EThgL7>]4]PlX@Hmz5P[3
 !i119 1
-R1
-R2
-8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
-FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
-!i122 231
-L0 2 13
 R3
 R4
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
+!i122 339
+L0 2 13
+R5
+R6
 r1
 !s85 0
 31
-R5
+R7
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp|
 !i113 0
-R6
-R7
+R8
+R1
 n@arith_@a@l@u
 XDriver_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv
-Z8 !s115 Execute_io
-Z9 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
-R0
+Z9 !s115 Execute_io
+Z10 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R2
 VeW@GV9LzRin?bPL]acQWz3
 r1
 !s85 0
@@ -72,29 +89,29 @@ r1
 IeW@GV9LzRin?bPL]acQWz3
 !i103 1
 S1
-R1
-Z10 w1768219343
+R3
+Z11 w1768219343
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv
 FDriverBase.sv
-Z11 Fdata_defs.v
-Z12 FPacket.sv
-!i122 225
-Z13 L0 2 0
-R4
+Z12 Fdata_defs.v
+Z13 FPacket.sv
+!i122 332
+Z14 L0 2 0
+R6
 31
-R5
+R7
 !s107 Packet.sv|data_defs.v|DriverBase.sv|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv|
 !i113 0
-Z14 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
-R7
+Z15 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
 n@driver_sv_unit
 XDriverBase_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv
-R8
 R9
-Z15 !s110 1768220608
+R10
+Z16 !s110 1768222863
 V17=YHXSgK=33`cJej>>6i2
 r1
 !s85 0
@@ -103,130 +120,196 @@ r1
 I17=YHXSgK=33`cJej>>6i2
 !i103 1
 S1
-R1
-R10
+R3
+R11
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv
-R11
 R12
-!i122 222
 R13
-R4
+!i122 329
+R14
+R6
 31
-Z16 !s108 1768220608.000000
+Z17 !s108 1768222863.000000
 !s107 Packet.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@driver@base_sv_unit
 YDUT_probe_if
-Z17 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
-R9
-R0
+Z18 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
+R10
+R2
 !i10b 1
 !s100 1flbIX0Wo<BQcmDl4zGSN3
 IadVP;N3T`63<QJ92^c`CI0
 S1
-R1
-R2
-Z18 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
-Z19 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
-!i122 228
-L0 35 0
 R3
 R4
+Z19 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
+Z20 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
+!i122 335
+L0 35 0
+R5
+R6
 r1
 !s85 0
 31
-R5
-Z20 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv|
-Z21 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv|
-!i113 0
-R14
 R7
+Z21 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv|
+Z22 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv|
+!i113 0
+R15
+R1
 n@d@u@t_probe_if
 vEx_Preproc
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
-Z22 !s110 1768220610
+Z23 !s110 1768222865
 !i10b 1
 !s100 3TfC1O0;Q3WiAPkG?H_752
 ITY6@SE]^f[K[_cU5H_OMF1
 !i119 1
-R1
-R2
-8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
-FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
-!i122 233
-L0 2 51
 R3
 R4
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
+!i122 341
+L0 2 51
+R5
+R6
 r1
 !s85 0
 31
-Z23 !s108 1768220610.000000
+R7
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp|
 !i113 0
-R6
-R7
+R8
+R1
 n@ex_@preproc
 YExecute_io
-R17
-R9
-R0
+R18
+R10
+R2
 !i10b 1
 !s100 zMBH6=6oS8K[AgZIz0VK]2
 IJo@So3nZO<TdS@0feMb860
 S1
-R1
-R2
-R18
-R19
-!i122 228
-R13
 R3
 R4
+R19
+R20
+!i122 335
+R14
+R5
+R6
 r1
 !s85 0
 31
-R5
-R20
-R21
-!i113 0
-R14
 R7
+R21
+R22
+!i113 0
+R15
+R1
 n@execute_io
+XExecute_tb_sv_unit
+Z24 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.tb.sv
+R10
+Z25 DXx4 work 14 Packet_sv_unit 0 22 PGeI`dh;gF1jdPOE1TLzl0
+Z26 DXx4 work 17 Generator_sv_unit 0 22 OQ>;RoMQ8JEYZFe`lfm^o2
+Z27 DXx4 work 14 Driver_sv_unit 0 22 eW@GV9LzRin?bPL]acQWz3
+Z28 DXx4 work 16 Receiver_sv_unit 0 22 =]`=2eNmmhc7Dk`W7jlc03
+Z29 DXx4 work 18 Scoreboard_sv_unit 0 22 <bLEOjWYl;>kS8mnTm2k61
+R2
+VBZfzED=Qf?P1`SzH5m>G>1
+r1
+!s85 0
+!i10b 1
+!s100 H0VOaOmn@T`DFMjQ9G`4_3
+IBZfzED=Qf?P1`SzH5m>G>1
+!i103 1
+S1
+R3
+Z30 w1768222860
+Z31 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.tb.sv
+Z32 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.tb.sv
+R12
+!i122 336
+L0 8 0
+R6
+31
+R7
+Z33 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.tb.sv|
+Z34 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.tb.sv|
+!i113 0
+R15
+R1
+n@execute_tb_sv_unit
+4Execute_test
+R24
+R10
+R25
+R26
+R27
+R28
+R29
+DXx4 work 18 Execute_tb_sv_unit 0 22 BZfzED=Qf?P1`SzH5m>G>1
+R2
+R5
+r1
+!s85 0
+!i10b 1
+!s100 S<ZhEWaOHS?kCl^oSY>2g2
+Ib6_K2<[:CgZDf6<eTnTeg1
+!s105 Execute_tb_sv_unit
+S1
+R3
+R30
+R31
+R32
+!i122 336
+L0 14 0
+R6
+31
+R7
+R33
+R34
+!i113 0
+R15
+R1
+n@execute_test
 vExecute_test_top
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv
-R9
-R0
+R10
+R2
 !i10b 1
 !s100 JOcV_Q9zDc4f>C<9Qm;6S1
 IS3WmZ@c6K9[F0V6=E9?jj3
 S1
-R1
+R3
 w1768219992
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv
-!i122 229
+!i122 337
 L0 2 44
-R3
-R4
+R5
+R6
 r1
 !s85 0
 31
-R5
+R7
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@execute_test_top
 XGenerator_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv
-R9
-R0
+R10
+R16
 VOQ>;RoMQ8JEYZFe`lfm^o2
 r1
 !s85 0
@@ -235,27 +318,27 @@ r1
 IOQ>;RoMQ8JEYZFe`lfm^o2
 !i103 1
 S1
-R1
+R3
 w1768219727
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv
-R11
 R12
-!i122 224
 R13
-R4
+!i122 331
+R14
+R6
 31
-R5
+R17
 !s107 Packet.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@generator_sv_unit
 XOutputPacket_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv
-R9
-R15
+R10
+R16
 V[Gi^W_L@lf8O`b@Ln>Ahk2
 r1
 !s85 0
@@ -264,26 +347,26 @@ r1
 I[Gi^W_L@lf8O`b@Ln>Ahk2
 !i103 1
 S1
-R1
+R3
 w1768219410
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv
-R11
-!i122 221
-Z24 L0 3 0
-R4
+R12
+!i122 328
+Z35 L0 3 0
+R6
 31
-R16
+R17
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@output@packet_sv_unit
 XPacket_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv
-R9
-R15
+R10
+R16
 VPGeI`dh;gF1jdPOE1TLzl0
 r1
 !s85 0
@@ -292,28 +375,28 @@ r1
 IPGeI`dh;gF1jdPOE1TLzl0
 !i103 1
 S1
-R1
-R10
+R3
+R11
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv
-R11
-!i122 220
-R13
-R4
+R12
+!i122 327
+R14
+R6
 31
-R16
+R17
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@packet_sv_unit
 XReceiver_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv
-Z25 !s115 DUT_probe_if
-R8
+Z36 !s115 DUT_probe_if
 R9
-R0
+R10
+R2
 V=]`=2eNmmhc7Dk`W7jlc03
 r1
 !s85 0
@@ -322,30 +405,30 @@ r1
 I=]`=2eNmmhc7Dk`W7jlc03
 !i103 1
 S1
-R1
-Z26 w1768219536
+R3
+Z37 w1768219536
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv
 FReceiverBase.sv
-R11
-Z27 FOutputPacket.sv
-!i122 226
-R24
-R4
+R12
+Z38 FOutputPacket.sv
+!i122 333
+R35
+R6
 31
-R5
+R7
 !s107 OutputPacket.sv|data_defs.v|ReceiverBase.sv|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@receiver_sv_unit
 XReceiverBase_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv
-R25
-R8
+R36
 R9
-R0
+R10
+R16
 VO0H^GT1Hj7I>=Wa`D2HIb3
 r1
 !s85 0
@@ -354,27 +437,27 @@ r1
 IO0H^GT1Hj7I>=Wa`D2HIb3
 !i103 1
 S1
-R1
-R26
+R3
+R37
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv
-R11
-R27
-!i122 223
-R24
-R4
+R12
+R38
+!i122 330
+R35
+R6
 31
-R16
+R17
 !s107 OutputPacket.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@receiver@base_sv_unit
 XScoreboard_sv_unit
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv
-R9
-R0
+R10
+R2
 V<bLEOjWYl;>kS8mnTm2k61
 r1
 !s85 0
@@ -383,70 +466,70 @@ r1
 I<bLEOjWYl;>kS8mnTm2k61
 !i103 1
 S1
-R1
+R3
 w1768219891
 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv
 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv
-R11
 R12
-R27
-!i122 227
 R13
-R4
+R38
+!i122 334
+R14
+R6
 31
-R5
+R7
 !s107 OutputPacket.sv|Packet.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv|
 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv|
 !i113 0
-R14
-R7
+R15
+R1
 n@scoreboard_sv_unit
 vShift_ALU
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
-R22
+R2
 !i10b 1
 !s100 P<aib<?J70h]R:0E>6N=Y2
 IVPPFzliCd4I?XRzO3XePg2
 !i119 1
-R1
-R2
-8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
-FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
-!i122 232
-L0 2 15
 R3
 R4
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
+!i122 340
+L0 2 15
+R5
+R6
 r1
 !s85 0
 31
-R5
+R7
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp|
 !i113 0
-R6
-R7
+R8
+R1
 n@shift_@a@l@u
 vTop
 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
-R22
+R23
 !i10b 1
 !s100 8SDE4IAG7iM]bSF<C]PIA2
 I8jm20V77Zm_2SzR5GF6K90
-R1
-R2
-8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
-FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
-!i122 234
-L0 3 47
 R3
 R4
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
+!i122 342
+L0 3 47
+R5
+R6
 r1
 !s85 0
 31
-R23
+!s108 1768222865.000000
 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v|
 !s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v|
 !i113 0
-R6
-R7
+R8
+R1
 n@top
