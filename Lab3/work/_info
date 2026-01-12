@@ -1,0 +1,452 @@
+m255
+K4
+z2
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/backup_later/ET4356/QuestaSim/lab_main/lab_1/uart
+vALU
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp
+Z0 !s110 1768220609
+!i10b 1
+!s100 oCBh[H@8B1;?[>dzZgW]41
+I2k^Sc35XbH2NIMD9c8SSc1
+!i119 1
+Z1 dD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3
+Z2 w1257046020
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp
+!i122 230
+L0 2 42
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2024.1;79
+r1
+!s85 0
+31
+Z5 !s108 1768220609.000000
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ALU.vp|
+!i113 0
+Z6 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z7 tCvgOpt 0
+n@a@l@u
+vArith_ALU
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
+R0
+!i10b 1
+!s100 MAd68[N5`X`g?^^z`P:G93
+I<EThgL7>]4]PlX@Hmz5P[3
+!i119 1
+R1
+R2
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp
+!i122 231
+L0 2 13
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Arith_ALU.vp|
+!i113 0
+R6
+R7
+n@arith_@a@l@u
+XDriver_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv
+Z8 !s115 Execute_io
+Z9 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R0
+VeW@GV9LzRin?bPL]acQWz3
+r1
+!s85 0
+!i10b 1
+!s100 LXcJ_afX8U[l4BW<2ijWQ3
+IeW@GV9LzRin?bPL]acQWz3
+!i103 1
+S1
+R1
+Z10 w1768219343
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv
+FDriverBase.sv
+Z11 Fdata_defs.v
+Z12 FPacket.sv
+!i122 225
+Z13 L0 2 0
+R4
+31
+R5
+!s107 Packet.sv|data_defs.v|DriverBase.sv|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Driver.sv|
+!i113 0
+Z14 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+n@driver_sv_unit
+XDriverBase_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv
+R8
+R9
+Z15 !s110 1768220608
+V17=YHXSgK=33`cJej>>6i2
+r1
+!s85 0
+!i10b 1
+!s100 __4N?Z>WdN7YIIi:2Wg8A2
+I17=YHXSgK=33`cJej>>6i2
+!i103 1
+S1
+R1
+R10
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv
+R11
+R12
+!i122 222
+R13
+R4
+31
+Z16 !s108 1768220608.000000
+!s107 Packet.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/DriverBase.sv|
+!i113 0
+R14
+R7
+n@driver@base_sv_unit
+YDUT_probe_if
+Z17 2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
+R9
+R0
+!i10b 1
+!s100 1flbIX0Wo<BQcmDl4zGSN3
+IadVP;N3T`63<QJ92^c`CI0
+S1
+R1
+R2
+Z18 8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
+Z19 FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv
+!i122 228
+L0 35 0
+R3
+R4
+r1
+!s85 0
+31
+R5
+Z20 !s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv|
+Z21 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.if.sv|
+!i113 0
+R14
+R7
+n@d@u@t_probe_if
+vEx_Preproc
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
+Z22 !s110 1768220610
+!i10b 1
+!s100 3TfC1O0;Q3WiAPkG?H_752
+ITY6@SE]^f[K[_cU5H_OMF1
+!i119 1
+R1
+R2
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp
+!i122 233
+L0 2 51
+R3
+R4
+r1
+!s85 0
+31
+Z23 !s108 1768220610.000000
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Ex_Preproc.vp|
+!i113 0
+R6
+R7
+n@ex_@preproc
+YExecute_io
+R17
+R9
+R0
+!i10b 1
+!s100 zMBH6=6oS8K[AgZIz0VK]2
+IJo@So3nZO<TdS@0feMb860
+S1
+R1
+R2
+R18
+R19
+!i122 228
+R13
+R3
+R4
+r1
+!s85 0
+31
+R5
+R20
+R21
+!i113 0
+R14
+R7
+n@execute_io
+vExecute_test_top
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv
+R9
+R0
+!i10b 1
+!s100 JOcV_Q9zDc4f>C<9Qm;6S1
+IS3WmZ@c6K9[F0V6=E9?jj3
+S1
+R1
+w1768219992
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv
+!i122 229
+L0 2 44
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Execute.test_top.sv|
+!i113 0
+R14
+R7
+n@execute_test_top
+XGenerator_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv
+R9
+R0
+VOQ>;RoMQ8JEYZFe`lfm^o2
+r1
+!s85 0
+!i10b 1
+!s100 c_cm7MgigRYoT^jL]2nJ`3
+IOQ>;RoMQ8JEYZFe`lfm^o2
+!i103 1
+S1
+R1
+w1768219727
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv
+R11
+R12
+!i122 224
+R13
+R4
+31
+R5
+!s107 Packet.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Generator.sv|
+!i113 0
+R14
+R7
+n@generator_sv_unit
+XOutputPacket_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv
+R9
+R15
+V[Gi^W_L@lf8O`b@Ln>Ahk2
+r1
+!s85 0
+!i10b 1
+!s100 3N6V>3T7<8Dbh`DbZ3oe02
+I[Gi^W_L@lf8O`b@Ln>Ahk2
+!i103 1
+S1
+R1
+w1768219410
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv
+R11
+!i122 221
+Z24 L0 3 0
+R4
+31
+R16
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/OutputPacket.sv|
+!i113 0
+R14
+R7
+n@output@packet_sv_unit
+XPacket_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv
+R9
+R15
+VPGeI`dh;gF1jdPOE1TLzl0
+r1
+!s85 0
+!i10b 1
+!s100 Xa6leX7zaY5KEf1UQzAi@3
+IPGeI`dh;gF1jdPOE1TLzl0
+!i103 1
+S1
+R1
+R10
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv
+R11
+!i122 220
+R13
+R4
+31
+R16
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Packet.sv|
+!i113 0
+R14
+R7
+n@packet_sv_unit
+XReceiver_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv
+Z25 !s115 DUT_probe_if
+R8
+R9
+R0
+V=]`=2eNmmhc7Dk`W7jlc03
+r1
+!s85 0
+!i10b 1
+!s100 9lR<U[?h?L]ZR9NVM_?zf3
+I=]`=2eNmmhc7Dk`W7jlc03
+!i103 1
+S1
+R1
+Z26 w1768219536
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv
+FReceiverBase.sv
+R11
+Z27 FOutputPacket.sv
+!i122 226
+R24
+R4
+31
+R5
+!s107 OutputPacket.sv|data_defs.v|ReceiverBase.sv|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Receiver.sv|
+!i113 0
+R14
+R7
+n@receiver_sv_unit
+XReceiverBase_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv
+R25
+R8
+R9
+R0
+VO0H^GT1Hj7I>=Wa`D2HIb3
+r1
+!s85 0
+!i10b 1
+!s100 547h3R;SQhDAKC8Uk1TfX0
+IO0H^GT1Hj7I>=Wa`D2HIb3
+!i103 1
+S1
+R1
+R26
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv
+R11
+R27
+!i122 223
+R24
+R4
+31
+R16
+!s107 OutputPacket.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/ReceiverBase.sv|
+!i113 0
+R14
+R7
+n@receiver@base_sv_unit
+XScoreboard_sv_unit
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv
+R9
+R0
+V<bLEOjWYl;>kS8mnTm2k61
+r1
+!s85 0
+!i10b 1
+!s100 4HAP:Rl86M[cJ]6oOn>Y`0
+I<bLEOjWYl;>kS8mnTm2k61
+!i103 1
+S1
+R1
+w1768219891
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv
+R11
+R12
+R27
+!i122 227
+R13
+R4
+31
+R5
+!s107 OutputPacket.sv|Packet.sv|data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Scoreboard.sv|
+!i113 0
+R14
+R7
+n@scoreboard_sv_unit
+vShift_ALU
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
+R22
+!i10b 1
+!s100 P<aib<?J70h]R:0E>6N=Y2
+IVPPFzliCd4I?XRzO3XePg2
+!i119 1
+R1
+R2
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp
+!i122 232
+L0 2 15
+R3
+R4
+r1
+!s85 0
+31
+R5
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Shift_ALU.vp|
+!i113 0
+R6
+R7
+n@shift_@a@l@u
+vTop
+2D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
+R22
+!i10b 1
+!s100 8SDE4IAG7iM]bSF<C]PIA2
+I8jm20V77Zm_2SzR5GF6K90
+R1
+R2
+8D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
+FD:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v
+!i122 234
+L0 3 47
+R3
+R4
+r1
+!s85 0
+31
+R23
+!s107 data_defs.v|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/backup_later/ET4356/Lab3_ALU_Verify/Lab3/Top.v|
+!i113 0
+R6
+R7
+n@top
